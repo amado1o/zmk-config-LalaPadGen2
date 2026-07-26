@@ -118,7 +118,7 @@
 &kp SEMI   &kp COMMA  &kp DOT       &kp P            &kp Q                                                    &kp Y        &kp G      &kp D        &kp M      &kp F
 &kp A      &kp O      &kp E         &lt 2 I          &kp U                                                    &kp B        &kp N      &kp T        &kp R      &kp S
 &kp Z      &kp X      &kp C         &kp V            &kp W                                                    &kp H        &kp J      &kp K        &kp L      &kp MINUS
-&kp LCTRL  &kp LWIN   &kp LEFT_ALT  &mt LCTRL LANG2  &mt LEFT_SHIFT SPACE  &mt LEFT_ALT LANG1  &kp BACKSPACE  &lt 1 ENTER  &kp ENTER  &mo 3        &none      &kp BACKSLASH
+&kp LCTRL  &kp LWIN   &kp LEFT_ALT  &mt LCTRL LANG2  &mt LEFT_SHIFT SPACE  &mt LEFT_ALT LANG1  &kp BACKSPACE  &lt 1 ENTER  &kp ENTER  &mo 3        &none      &kp SLASH
            &none      &kp RIGHT     &kp DOWN         &kp LEFT              &kp UP              &kp UP         &kp LEFT     &kp DOWN   &kp RIGHT    &none
 &mkp LCLK  &mkp RCLK  &mkp MCLK                                                                                                       &mkp LCLK    &mkp RCLK  &mkp MCLK
 &mkp MB4   &mkp MB5   &kp LG(TAB)   &kp LG(D)        &kp LCTRL                                                &mkp MB4     &mkp MB5   &kp LG(TAB)  &kp LG(D)  &kp LCTRL
@@ -142,9 +142,9 @@
             display-name = "tertiary_layer";
             bindings = <
 &kp APOS              &kp FSLH          &kp N1            &trans    &trans                        &kp PAGE_UP     &kp BACKSPACE   &kp ESCAPE    &kp DELETE  &kp LS(INT3)
-&kp CARET             &kp LEFT_ALT      &kp LEFT_SHIFT    &trans    &trans                        &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW  &kp RIGHT   &kp LS(EQUAL)
+&kp LEFT_ALT          &kp LCTRL         &kp LEFT_SHIFT    &trans    &trans                        &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW  &kp RIGHT   &kp LS(EQUAL)
 &kp LS(LEFT_BRACKET)  &kp LS(NUMBER_2)  &kp LS(NUMBER_7)  &trans    &trans                        &kp PAGE_DOWN   &kp HOME        &kp F2        &kp END     &kp LS(INT1)
-&trans                &trans            &trans            &kp HOME  &kp TAB  &kp END  &kp ESCAPE  &trans          &trans          &trans        &trans      &kp BACKSLASH
+&trans                &trans            &trans            &kp HOME  &kp TAB  &kp END  &kp ESCAPE  &trans          &trans          &trans        &trans      &kp NON_US_BACKSLASH
                       &trans            &trans            &trans    &trans   &trans   &trans      &trans          &trans          &trans        &trans
 &trans                &trans            &trans                                                                                    &trans        &trans      &trans
 &trans                &trans            &trans            &trans    &trans                        &trans          &trans          &trans        &trans      &trans
