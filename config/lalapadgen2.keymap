@@ -141,13 +141,13 @@
         TERTIARY_LAYER {
             display-name = "tertiary_layer";
             bindings = <
-&kp APOS          &kp FSLH       &kp N1        &trans    &trans                        &kp PAGE_UP     &kp BACKSPACE   &kp ESCAPE    &kp DELETE  &kp LS(INT3)
-&kp CARET         &kp AMPERSAND  &kp ASTERISK  &trans    &trans                        &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW  &kp RIGHT   &kp LS(EQUAL)
-&kp LEFT_BRACKET  &kp NUMBER_2   &kp NUMBER_7  &trans    &trans                        &kp PAGE_DOWN   &kp HOME        &kp F2        &kp END     &kp LS(INT1)
-&trans            &trans         &trans        &kp HOME  &kp TAB  &kp END  &kp ESCAPE  &trans          &trans          &trans        &trans      &kp BACKSLASH
-                  &trans         &trans        &trans    &trans   &trans   &trans      &trans          &trans          &trans        &trans
-&trans            &trans         &trans                                                                                &trans        &trans      &trans
-&trans            &trans         &trans        &trans    &trans                        &trans          &trans          &trans        &trans      &trans
+&kp APOS              &kp FSLH          &kp N1            &trans    &trans                        &kp PAGE_UP     &kp BACKSPACE   &kp ESCAPE    &kp DELETE  &kp LS(INT3)
+&kp CARET             &kp LEFT_ALT      &kp LEFT_SHIFT    &trans    &trans                        &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW  &kp RIGHT   &kp LS(EQUAL)
+&kp LS(LEFT_BRACKET)  &kp LS(NUMBER_2)  &kp LS(NUMBER_7)  &trans    &trans                        &kp PAGE_DOWN   &kp HOME        &kp F2        &kp END     &kp LS(INT1)
+&trans                &trans            &trans            &kp HOME  &kp TAB  &kp END  &kp ESCAPE  &trans          &trans          &trans        &trans      &kp BACKSLASH
+                      &trans            &trans            &trans    &trans   &trans   &trans      &trans          &trans          &trans        &trans
+&trans                &trans            &trans                                                                                    &trans        &trans      &trans
+&trans                &trans            &trans            &trans    &trans                        &trans          &trans          &trans        &trans      &trans
             >;
         };
 
