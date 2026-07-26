@@ -72,6 +72,11 @@
             bindings = <&wrap_bracket>;
             key-positions = <4 5>;
         };
+
+        kpEnter {
+            bindings = <&combo_enter>;
+            key-positions = <23 26>;
+        };
     };
 
     macros {
@@ -95,6 +100,13 @@
             bindings = <&kp RIGHT_BRACKET &kp NON_US_HASH &kp LEFT_ARROW>;
             label = "WRAP_BRACKET";
         };
+
+        combo_enter: combo_enter {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp ENTER>;
+            label = "COMBO_ENTER";
+        };
     };
 
     keymap {
@@ -103,13 +115,13 @@
         DEFAULT_LAYER {
             display-name = "Default";
             bindings = <
-&kp SEMI   &kp COMMA  &kp DOT       &kp P            &kp Q                                                    &kp Y        &kp G     &kp D           &kp M           &kp F
-&kp A      &kp O      &kp E         &lt 2 I          &kp U                                                    &kp B        &kp N     &kp T           &kp R           &kp S
-&kp Z      &kp X      &kp C         &kp V            &kp W                                                    &kp H        &kp J     &kp K           &kp L           &kp MINUS
-&kp LCTRL  &kp LWIN   &kp LEFT_ALT  &mt LCTRL LANG2  &mt LEFT_SHIFT SPACE  &mt LEFT_ALT LANG1  &kp BACKSPACE  &lt 1 ENTER  &mo 3     &kp LANGUAGE_2  &kp LANGUAGE_1  &kp BACKSLASH
-           &none      &kp RIGHT     &kp DOWN         &kp LEFT              &kp UP              &kp UP         &kp LEFT     &kp DOWN  &kp RIGHT       &none
-&mkp LCLK  &mkp RCLK  &mkp MCLK                                                                                                      &mkp LCLK       &mkp RCLK       &mkp MCLK
-&mkp MB4   &mkp MB5   &kp LG(TAB)   &kp LG(D)        &kp LCTRL                                                &mkp MB4     &mkp MB5  &kp LG(TAB)     &kp LG(D)       &kp LCTRL
+&kp SEMI   &kp COMMA  &kp DOT       &kp P            &kp Q                                                    &kp Y        &kp G      &kp D        &kp M      &kp F
+&kp A      &kp O      &kp E         &lt 2 I          &kp U                                                    &kp B        &kp N      &kp T        &kp R      &kp S
+&kp Z      &kp X      &kp C         &kp V            &kp W                                                    &kp H        &kp J      &kp K        &kp L      &kp MINUS
+&kp LCTRL  &kp LWIN   &kp LEFT_ALT  &mt LCTRL LANG2  &mt LEFT_SHIFT SPACE  &mt LEFT_ALT LANG1  &kp BACKSPACE  &lt 1 ENTER  &kp ENTER  &mo 3        &none      &kp BACKSLASH
+           &none      &kp RIGHT     &kp DOWN         &kp LEFT              &kp UP              &kp UP         &kp LEFT     &kp DOWN   &kp RIGHT    &none
+&mkp LCLK  &mkp RCLK  &mkp MCLK                                                                                                       &mkp LCLK    &mkp RCLK  &mkp MCLK
+&mkp MB4   &mkp MB5   &kp LG(TAB)   &kp LG(D)        &kp LCTRL                                                &mkp MB4     &mkp MB5   &kp LG(TAB)  &kp LG(D)  &kp LCTRL
             >;
         };
 
